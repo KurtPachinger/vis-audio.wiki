@@ -1,6 +1,6 @@
 Welcome to the vis-audio wiki!
 
-## experience
+## Overview
 The user may interact with audio and physics, scoring points or enjoying a screensaver.
 
 ### MIDI Visualizer
