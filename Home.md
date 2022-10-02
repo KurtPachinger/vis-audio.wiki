@@ -24,7 +24,7 @@ Magenta Music module
 * `button` -- upload MIDI file
 * `config` -- for `mm.PianoRollSVGVisualizer`
 * `dom` -- for `mm.PianoRollSVGVisualizer`
-* `mmPlay` -- for `mm.Player`
+* `mmPlay` -- for `mm.Player`, re-syncs clock, and lights up shield when `note.active` is `note.isDrumBD`
 * `playback` -- audio control from button
 * `state` -- playback state
 
@@ -89,7 +89,7 @@ Init function to setup scene, physics, and event listeners
 * `raycaster` -- intersects midi beat
 * `resize` -- throttle canvas
 * `tween` -- schedules `var.time` destinations 
-* `update` -- sets LOD from `loss`, raycasts `midiBeat`, rotates shield, and `demo` (camera, light, visualizer)
+* `update` -- sets LOD from `loss`, halts complex MIDI, raycasts `midiBeat`, rotates shield, and `demo` (camera, light, visualizer)
 
 ### `var`
 * `PATH` -- generic and specific visualizer preset data
