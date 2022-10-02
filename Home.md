@@ -45,7 +45,7 @@ Config, used by `dat.GUI` and `ux`.
 * `demo` -- alternate presets `ux.update`, scheduling `ux.tween` to `var.time`
 * `intensity` -- global light value
 * `iso` -- relative unit, to scale a note
-* `loss` -- relative unit, to moderates quality
+* `loss` -- relative unit, to moderate quality
 * `primary` -- used by lights and materials
 * `shield` -- rotation
 * `type` -- spectrum variation for visualizer preset
