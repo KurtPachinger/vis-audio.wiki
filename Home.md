@@ -86,7 +86,7 @@ Init function to setup scene, physics, and event listeners
 * `beat` -- classify note, then reset and schedule instanced `midiBeat` userData
 * `mouse` -- 
 * `pointer` -- cursor x/y
-* `raycaster` -- intersects midi beat
+* `raycaster` -- intersects `midi` `beat`
 * `resize` -- throttle canvas
 * `tween` -- schedules `var.time` destinations 
 * `update` -- sets LOD from `loss`, halts complex MIDI, raycasts `midiBeat`, rotates shield, and `demo` (camera, light, visualizer)
