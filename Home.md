@@ -50,21 +50,27 @@ Config, used by `dat.GUI` and `ux`
 * `shield` -- rotation
 * `type` -- spectrum variation for visualizer preset
 
-### `fmesh` (power, opts): 
+### `fmesh` (power, opts)
 Add spectrum bands using specified power. Outputs an InstancedMesh based on `vars.PATH`.
 
 ### `fnoise` (timestamp, frequency, mesh, type)
 Visualize bass/treble on `vars.environ` using WebAudio from `WA` each `render`.
 
-### `fpath`
+### `fpath` (arg, opts)
+Creates visualizer `PATH` coordinates, then outputs `fmesh`.
 
-### `fwave`
+### `fwave` (vars, bpf)
+Primary source of visualizer updates from `WA` affecting position and physics.
 
 ### `gui`
+Dat.GUI utility access to `controllers`, `create`, and `set`.
 
-### `mat`
+### `mat` (opts)
+Utility to create a THREE.Material, or coerce its type based on quality loss
 
-### `midi`
+### `midi` (file)
+Called on `MM.button`, it creates a `noteSequence` and bins notes (for draw range), with instrument type.
+Called every `render`, it updates `midiNote` and `midiBeat` from clocks. Uses `cfg.loss` to drop frames.
 
 ### `render`
 
