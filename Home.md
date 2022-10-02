@@ -20,7 +20,7 @@ The user may interact with audio and physics, scoring points or enjoying a scree
 
 ## `vis`
 ### `MM`
-Magenta Music module
+Magenta Music module.
 * `button` -- upload MIDI file
 * `config` -- for `mm.PianoRollSVGVisualizer`
 * `dom` -- for `mm.PianoRollSVGVisualizer`
@@ -29,7 +29,7 @@ Magenta Music module
 * `state` -- playback state
 
 ### `WA`
-WebAudio module
+WebAudio module.
 * `analyser` -- `THREE.AudioAnalyser` uses `WA.sound`
 * `button` -- audio control from button
 * `help` -- returns `avg` and `max` from Array
@@ -37,7 +37,7 @@ WebAudio module
 * `sound` -- `THREE.Audio`
 
 ### `cfg`
-Config, used by `dat.GUI` and `ux`
+Config, used by `dat.GUI` and `ux`.
 * `accents` -- used by lights and materials
 * `axis` -- focal majority for visualizer preset
 * `bands` -- peaks for `fpath` use power from `max`
@@ -66,7 +66,7 @@ Primary source of visualizer updates from `WA` affecting position and physics.
 Dat.GUI utility access to `controllers`, `create`, and `set`.
 
 ### `mat` (opts)
-Utility to create a THREE.Material, or coerce its type based on quality loss
+Utility to create a THREE.Material, or coerce its type based on quality loss.
 
 ### `midi` (file)
 * Called on `MM.button`, it creates a `noteSequence` and bins notes (for draw range), with instrument type.
@@ -74,13 +74,13 @@ Utility to create a THREE.Material, or coerce its type based on quality loss
 * ...also idle state.
 
 ### `render`
-Update `ux.update`, `WA`, and `midi` 
+Update `ux.update`, `WA`, and `midi`.
 
 ### `stats`
 --
 
 ### `three`
-Init function to setup scene, physics, and event listeners
+Init function to setup scene, physics, and event listeners.
 
 ### `ux`
 * `beat` -- classify note, then reset and schedule instanced `midiBeat` userData
