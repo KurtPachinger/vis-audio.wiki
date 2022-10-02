@@ -16,3 +16,59 @@ The user may interact with audio and physics, scoring points or enjoying a scree
 * Offer playback controls.
 * View spectrum with presets.
 * View bass and treble with noise.
+
+
+## `vis`
+`MM` -- Magenta Music
+* `button` -- upload MIDI file
+* `config` -- for `mm.PianoRollSVGVisualizer`
+* `dom` -- for `mm.PianoRollSVGVisualizer`
+* `mmPlay` -- for `mm.Player`
+* `playback` -- audio control from button
+* `state` -- playback state
+
+`WA` -- WebAudio
+* `analyser` -- `THREE.AudioAnalyser` uses `WA.sound`
+* `button` -- audio control from button
+* `help` -- returns `avg` and `max` from Array
+* `noise` -- `Perlin`
+* `sound` -- `THREE.Audio`
+
+`cfg` -- dat.GUI
+* `accents` -- used by lights and materials
+* `axis` -- focal majority for visualizer preset
+* `bands` -- peaks for `fpath` use power from `max`
+* `delay` -- countdown timer for `midi` playback
+* `demo` -- alternate presets `ux.update`, scheduling `ux.tween` to `var.time`
+* `intensity` -- global light value
+* `iso` -- relative unit, to scale a note
+* `loss` -- relative unit, to moderates quality
+* `primary` -- used by lights and materials
+* `shield` -- rotation
+* `type` -- spectrum variation for visualizer preset
+
+`fmesh` -- adds spectrum bands at specified power, via InstancedMesh from `PATH`
+
+`fnoise` -- 
+
+`fpath`
+
+`fwave`
+
+`gui`
+
+`mat`
+
+`midi`
+
+`render`
+
+`stats`
+
+`three`
+
+`ux`
+
+`var`
+
+
