@@ -69,8 +69,9 @@ Dat.GUI utility access to `controllers`, `create`, and `set`.
 Utility to create a THREE.Material, or coerce its type based on quality loss
 
 ### `midi` (file)
-Called on `MM.button`, it creates a `noteSequence` and bins notes (for draw range), with instrument type.
-Called every `render`, it updates `midiNote` and `midiBeat` from clocks. Uses `cfg.loss` to drop frames.
+* Called on `MM.button`, it creates a `noteSequence` and bins notes (for draw range), with instrument type.
+* Called every `render`, it updates `midiNote` and `midiBeat` from clocks. Uses `cfg.loss` to drop frames.
+* ...also idle state.
 
 ### `render`
 Update `ux.update`, `WA`, and `midi` 
@@ -111,4 +112,4 @@ Init function to setup scene, physics, and event listeners
 * `resolution` -- 
 * `scene` -- 
 * `sceneMIDI` -- low-resolution scene for `midiNote` RenderTarget 
-* `time` -- LOD and `ux` scheduler
+* `time` -- LOD delta and `ux` scheduler
