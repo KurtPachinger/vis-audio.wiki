@@ -19,7 +19,7 @@ The user may interact with audio and physics, scoring points or enjoying a scree
 
 
 ## `vis`
-`MM` -- Magenta Music
+### `MM` -- Magenta Music
 * `button` -- upload MIDI file
 * `config` -- for `mm.PianoRollSVGVisualizer`
 * `dom` -- for `mm.PianoRollSVGVisualizer`
@@ -27,14 +27,14 @@ The user may interact with audio and physics, scoring points or enjoying a scree
 * `playback` -- audio control from button
 * `state` -- playback state
 
-`WA` -- WebAudio
+### `WA` -- WebAudio
 * `analyser` -- `THREE.AudioAnalyser` uses `WA.sound`
 * `button` -- audio control from button
 * `help` -- returns `avg` and `max` from Array
 * `noise` -- `Perlin`
 * `sound` -- `THREE.Audio`
 
-`cfg` -- dat.GUI
+### `cfg` -- dat.GUI
 * `accents` -- used by lights and materials
 * `axis` -- focal majority for visualizer preset
 * `bands` -- peaks for `fpath` use power from `max`
@@ -47,28 +47,28 @@ The user may interact with audio and physics, scoring points or enjoying a scree
 * `shield` -- rotation
 * `type` -- spectrum variation for visualizer preset
 
-`fmesh` -- adds spectrum bands at specified power, via InstancedMesh from `PATH`
+### `fmesh` -- adds spectrum bands at specified power, via InstancedMesh from `PATH`
 
-`fnoise` -- 
+### `fnoise` -- 
 
-`fpath`
+### `fpath`
 
-`fwave`
+### `fwave`
 
-`gui`
+### `gui`
 
-`mat`
+### `mat`
 
-`midi`
+### `midi`
 
-`render`
+### `render`
 
-`stats`
+### `stats`
 
-`three`
+### `three`
 
-`ux`
+### `ux`
 
-`var`
+### `var`
 
 
