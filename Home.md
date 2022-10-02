@@ -82,12 +82,33 @@ Update `ux.update`, `WA`, and `midi`
 Init function to setup scene, physics, and event listeners
 
 ### `ux`
-* beat -- classify note, then reset and schedule instanced `midiBeat` userData
-* mouse -- 
-* pointer -- cursor x/y
-* raycaster -- intersects midi beat
-* resize -- throttle canvas
-* tween -- schedules `var.time` destinations 
-* update -- sets LOD from `loss`, raycasts `midiBeat`, rotates shield, and `demo` (camera, light, visualizer)
+* `beat` -- classify note, then reset and schedule instanced `midiBeat` userData
+* `mouse` -- 
+* `pointer` -- cursor x/y
+* `raycaster` -- intersects midi beat
+* `resize` -- throttle canvas
+* `tween` -- schedules `var.time` destinations 
+* `update` -- sets LOD from `loss`, raycasts `midiBeat`, rotates shield, and `demo` (camera, light, visualizer)
 
 ### `var`
+* `PATH` -- generic and specific visualizer preset data
+* `camera` -- 
+* `cameraCatmull` -- below the scene it creates a renderTexture
+* `controls` -- 
+* `environ` -- Group of THREE scene
+* `frame` -- 
+* `freqBand` -- main visualizer InstancedMesh
+* `freqPeak` -- on-demand physics blocks InstancedMeshes
+* `matCatmullL` -- line material for bands (debug)
+* `matCatmullM` -- mesh material for radial oscillator
+* `matCatmullT` -- texture for flower-pulse-drumpad-things
+* `midiBeat` -- interactive MIDI notes
+* `midiNote` -- PlaneGeometry InstancedMesh used by `MM` to render `noteSequence`
+* `physics` -- reference Oimo
+* `renderCatmull` -- RenderTarget for `matCatmullT`
+* `renderMIDI` -- RenderTarget for `midiNote`
+* `renderer` -- 
+* `resolution` -- 
+* `scene` -- 
+* `sceneMIDI` -- low-resolution scene for `midiNote` RenderTarget 
+* `time` -- LOD and `ux` scheduler
