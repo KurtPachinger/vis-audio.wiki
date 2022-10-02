@@ -19,7 +19,8 @@ The user may interact with audio and physics, scoring points or enjoying a scree
 
 
 ## `vis`
-### `MM` -- Magenta Music
+### `MM`
+Magenta Music module
 * `button` -- upload MIDI file
 * `config` -- for `mm.PianoRollSVGVisualizer`
 * `dom` -- for `mm.PianoRollSVGVisualizer`
@@ -27,14 +28,16 @@ The user may interact with audio and physics, scoring points or enjoying a scree
 * `playback` -- audio control from button
 * `state` -- playback state
 
-### `WA` -- WebAudio
+### `WA`
+WebAudio module
 * `analyser` -- `THREE.AudioAnalyser` uses `WA.sound`
 * `button` -- audio control from button
 * `help` -- returns `avg` and `max` from Array
 * `noise` -- `Perlin`
 * `sound` -- `THREE.Audio`
 
-### `cfg` -- dat.GUI
+### `cfg`
+Config, used by `dat.GUI` and `ux`
 * `accents` -- used by lights and materials
 * `axis` -- focal majority for visualizer preset
 * `bands` -- peaks for `fpath` use power from `max`
@@ -47,9 +50,11 @@ The user may interact with audio and physics, scoring points or enjoying a scree
 * `shield` -- rotation
 * `type` -- spectrum variation for visualizer preset
 
-### `fmesh` -- adds spectrum bands at specified power, via InstancedMesh from `PATH`
+### `fmesh` (power, opts): 
+Add spectrum bands using specified power. Outputs an InstancedMesh based on `vars.PATH`.
 
-### `fnoise` -- 
+### `fnoise` (timestamp, frequency, mesh, type)
+Visualize bass/treble on `vars.environ` using WebAudio from `WA` each `render`.
 
 ### `fpath`
 
