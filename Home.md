@@ -73,13 +73,21 @@ Called on `MM.button`, it creates a `noteSequence` and bins notes (for draw rang
 Called every `render`, it updates `midiNote` and `midiBeat` from clocks. Uses `cfg.loss` to drop frames.
 
 ### `render`
+Update `ux.update`, `WA`, and `midi` 
 
 ### `stats`
+--
 
 ### `three`
+Init function to setup scene, physics, and event listeners
 
 ### `ux`
+* beat -- classify note, then reset and schedule instanced `midiBeat` userData
+* mouse -- 
+* pointer -- cursor x/y
+* raycaster -- intersects midi beat
+* resize -- throttle canvas
+* tween -- schedules `var.time` destinations 
+* update -- sets LOD from `loss`, raycasts `midiBeat`, rotates shield, and `demo` (camera, light, visualizer)
 
 ### `var`
-
-
