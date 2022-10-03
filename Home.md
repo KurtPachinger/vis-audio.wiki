@@ -45,7 +45,8 @@ Config, used by `dat.GUI` and `ux`.
 * `demo` -- alternate presets `ux.update`, scheduling `ux.tween` to `var.time`
 * `intensity` -- global light value
 * `iso` -- relative unit, to scale a note
-* `loss` -- relative unit, to moderate quality
+* `loss` -- relative unit, to moderate quality. Used as DPI, and by `midi` to drop frames. Also reduces `polySynth.maxPolyphony` or halts playback of complex MIDI.
+
 * `primary` -- used by lights and materials
 * `shield` -- rotation
 * `type` -- spectrum variation for visualizer preset
@@ -89,7 +90,11 @@ Init function to setup scene, physics, and event listeners.
 * `raycaster` -- intersects a `beat` from `midi` in `ux`
 * `resize` -- throttle canvas
 * `tween` -- schedules `var.time` destinations 
-* `update` -- sets LOD from `loss`, halts complex MIDI, raycasts `midiBeat`, rotates shield, and `demo` (camera, light, visualizer)
+* `update` -- 
+  * sets `cfg.loss` from framerate and resolution
+  * raycasts `midiBeat`
+  * rotates shield
+  * cycles `demo`: camera, light, visualizer
 
 ### `var`
 * `PATH` -- generic and specific visualizer preset data
