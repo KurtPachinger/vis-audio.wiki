@@ -71,7 +71,7 @@ Utility to create a THREE.Material, or coerce its type based on quality loss.
 
 ### `midi` (file)
 * Called on `MM.button`, it creates a `noteSequence` and bins notes (for draw range), with instrument type.
-* Called every `render`, it updates `midiNote` and `midiBeat` from clocks. Uses `cfg.loss` to drop frames.
+* Called every `render`, it updates `midiNote` and `midiBeat` from clocks.
 * ...also idle state.
 
 ### `render`
