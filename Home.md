@@ -33,7 +33,7 @@ WebAudio module.
 * `analyser` -- `THREE.AudioAnalyser` uses `WA.sound`
 * `button` -- audio control from button
 * `help` -- returns `avg` and `max` from Array
-* `noise` -- [Perlin, FBM](https://github.com/FarazzShaikh/three-noise)
+* `noise` -- [Perlin, FBM](https://github.com/FarazzShaikh/three-noise) makes skybox and ceiling pulse with treble/bass respectively.
 * `sound` -- `THREE.Audio`
 
 ### `cfg`
