@@ -37,7 +37,7 @@ WebAudio module.
 * `sound` -- `THREE.Audio`
 
 ### `cfg`
-Config, used by `dat.GUI` and `ux`.
+Config, used by `gui.set` and `ux`.
 * `accents` -- used by lights and materials
 * `axis` -- focal majority for visualizer preset
 * `bands` -- peaks for `fpath` use power from `max`
@@ -45,7 +45,7 @@ Config, used by `dat.GUI` and `ux`.
 * `demo` -- alternate presets `ux.update`, scheduling `ux.tween` to `var.time`
 * `intensity` -- global light value
 * `iso` -- relative unit, to scale a note
-* `loss` -- relative unit, to moderate quality. Used as DPI, and by `midi` to drop frames. Also reduces `polySynth.maxPolyphony` or halts playback of complex MIDI.
+* `loss` -- relative unit, to moderate quality. Decreases DPI, and drops frames in `midi`. Reduces `polySynth.maxPolyphony` for complex MIDI playback. 
 
 * `primary` -- used by lights and materials
 * `shield` -- rotation
@@ -91,7 +91,7 @@ Init function to setup scene, physics, and event listeners.
 * `resize` -- throttle canvas
 * `tween` -- schedules `var.time` destinations 
 * `update` -- 
-  * sets `cfg.loss` from framerate and resolution
+  * sets `cfg.loss` from resolution and delta. Stops critically slow MIDI playback.
   * raycasts `midiBeat`
   * rotates shield
   * cycles `demo`: camera, light, visualizer
